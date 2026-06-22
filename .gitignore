@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Scala / sbt (streaming, Phase 2)
+target/
+project/target/
+project/project/
+.bsp/
+
+# Local streaming data (checkpoints, parquet features)
+data/
+
+# OS cruft
+.DS_Store
+
+# Local env file (only the template, .env.example, is tracked)
+.env
+
+# Local Claude Code config / agent settings
+.claude/
+settings.local.json

@@ -1,0 +1,22 @@
+[project]
+name = "kestrel-fraud-detection"
+version = "0.1.0"
+description = "Kestrel — real-time fraud detection on a streaming transaction pipeline (Kafka, Spark, Ray/MLflow, FastAPI)."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "confluent-kafka==2.6.1",
+    "prometheus-client==0.21.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["producer/tests"]
+markers = [
+    "slow: end-to-end tests that spin up Ray/MLflow (training/tests); deselect with -m 'not slow'",
+]
