@@ -1,0 +1,13 @@
+# Metadata for the shared contract package. In this monorepo the package is
+# consumed via PYTHONPATH (each service image COPYs kestrel_contract/ to /app and
+# sets PYTHONPATH=/app), exactly like the producer/ and training/ packages — it
+# is not pip-installed. This file records the package's identity and its only
+# runtime dependency so the contract stays self-describing.
+[project]
+name = "kestrel-contract"
+version = "0.1.0"
+description = "Kestrel shared train/serve feature contract and Kafka topic event schemas."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2",
+]
