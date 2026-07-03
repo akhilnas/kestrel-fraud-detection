@@ -1,0 +1,10 @@
+ray[tune,train]==2.9.3
+mlflow==2.14.1
+xgboost==2.0.3
+xgboost-ray==0.1.19  # required by ray.train.xgboost.XGBoostTrainer
+scikit-learn==1.4.2
+pydantic==2.9.2  # kestrel_contract event schemas (shared with inference)
+pandas==2.2.2
+pyarrow==15.0.2
+numpy==1.26.4
+setuptools<70  # ray 2.9 imports pkg_resources._vendor.packaging, removed in setuptools 70+
